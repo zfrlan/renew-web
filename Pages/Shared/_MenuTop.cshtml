@@ -1,0 +1,46 @@
+<div
+    class="   gap-6 text-white    font-normal p-2  *:hover:text-christi-600  hidden  md:flex items-center justify-center *:text-center   ">
+    <a class="block" href="/Index/#aboutus">About us </a>
+    <a class="block" href="/Index/#critical">Critical Issues</a>
+    <a class="block" href="/Index/#benefits">Why Choose us</a>
+    <a class="block" href="/Index/#howitworks">How it works </a>
+
+</div>
+
+<div class="w-full text-right relative md:hidden   ">
+    <button type="button"  onclick="showPopup()"
+        class=" text-white bg-christi-600  hover:bg-christi-800 focus:ring-4 focus:outline-none focus:ring-christi-300 font-medium rounded-full text-sm p-3 text-center inline-flex items-center me-2">
+        <svg class="w-6 h-6  " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none"
+            viewBox="0 0 24 24">
+            <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14" />
+        </svg>
+
+        <span class="sr-only">Contacts</span>
+    </button>
+    <div id="mnuPanel" class="  border  absolute hidden -top-4 -right-6 rounded-2xl shadow-2xl  border-gray-400     bg-white  min-w-xs  w-full  " onclick="closePopup()">
+       <div class="p-2 float-end cursor-pointer me-2 mt-2">
+        <svg class="w-6 h-6 text-gray-500 " aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 17.94 6M18 18 6.06 6"/>
+</svg>
+
+       </div>
+        <div class="flex flex-col *:border-b  *:border-gray-400 items-center justify-center w-full text-gray-600 *:w-full *:px-10 *:py-3  *:text-center  *:hover:bg-gray-200  *:text-nowrap px-2 ">
+            <a class="block" href="/Index/#aboutus">About us </a>
+            <a class="block" href="/Index/#critical">Critical Issues</a>
+            <a class="block" href="/Index/#benefits">Why Choose us</a>
+            <a class="block" href="/Index/#howitworks">How it works </a>
+            <a class="block text-christi-600 font-semibold" href="/Contact">Contact</a>
+        </div>
+    </div>
+</div>
+    <script>
+        function showPopup() {
+            document.getElementById("mnuPanel").style.display = "block";
+          //  document.getElementById("overlay").style.display = "block";
+        }
+
+        function closePopup() {
+            document.getElementById("mnuPanel").style.display = "none";
+           // document.getElementById("overlay").style.display = "none";
+        }
+    </script>

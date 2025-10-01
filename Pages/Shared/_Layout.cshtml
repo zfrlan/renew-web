@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PPA HUB </title>
+    <link rel="stylesheet" href="/css/output.css" asp-append-version="true">
+
+</head>
+
+<body class="bg-gray-900   w-full min-h-screen  min-w-sm">
+
+    <div class="mx-auto max-w-[1440px]   w-full h-auto relative    ">
+
+        <header class="sticky  top-0   z-30  w-full px-2 py-4 ">
+            <div  class="px-6   flex gap-4 items-center bg-linear-to-t from-gray-100/30 to-gray-600/50  backdrop-blur-xl   h-24 w-full rounded-full    ">
+                <img src="~/assets/LogoOsnovniBijelo.svg" alt="PPA HUB for South-Eastern Europe"
+                    class="  border  border-transparent w-36   ">
+                <div class="grow   ">
+                    <partial name="/Pages/Shared/_MenuTop.cshtml" />
+                </div>
+
+
+                <div class="md:w-32  md:block hidden">
+                    <a href="/Contact"
+                        class="    bg-christi-600 cursor-pointer text-white text-sm font-medium px-6 py-2.5 rounded-lg shadow-md hover:bg-christi-800 transition">
+                        Contact
+                    </a>
+                </div>
+
+            </div>
+        </header>
+
+        <main role="main" class="pb-0 w-full min-w-[360px]">
+            @RenderBody()
+        </main>
+        <footer id=" " class="min-h-92  bg-white w-full">
+            <partial name="/Pages/Shared/_Footer.cshtml" />
+        </footer>
+    </div>
+
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

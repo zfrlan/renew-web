@@ -1,0 +1,14 @@
+dotnet publish ppa-web2a.csproj -c Release -o ./publish -f net8.0
+
+ npm init -y
+
+ npm i tailwindcss @tailwindcss/postcss;
+
+ Create a postcss.config.js file in the root of your project and add the following content to configure PostCSS:
+
+module.exports = {
+    plugins: {
+      tailwindcss: {},
+     
+    }
+  }

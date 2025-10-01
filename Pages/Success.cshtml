@@ -1,0 +1,18 @@
+@page
+@model  SuccessModel
+@{
+    ViewData["Title"] = "Poruka poslana";
+}
+ 
+<div class="flex  items-center justify-center  p-10  pb-32 bg-gray-100 w-full  bg-[url('/assets/bg-x.png')] bg-right  bg-no-repeat  ">
+    <div class=" w-full  py-20 text-gray-600 flex  flex-col ">
+  
+    <h2 class="text-xl text-clementine-600 my-8">Vaša poruka je uspješno poslana! </h2>
+    <p>Hvala vam što ste nas kontaktirali. Odgovorit ćemo vam u najkraćem mogućem roku.</p>
+   
+
+    <a asp-page="Index"  class="w-64 mt-10  text-center bg-blue-600 text-white p-2.5 rounded-lg hover:bg-blue-700 transition">
+        Povratak na početnu stranicu
+    </a>
+</div>
+</div>
